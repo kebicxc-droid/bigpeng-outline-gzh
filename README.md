@@ -68,7 +68,7 @@ B 第一人称故事（读者来看人怎么过来的）
 ## 安装
 
 ```bash
-git clone https://github.com/adai1838317852-star/bigpeng-outline-gzh.git \
+git clone https://github.com/kebicxc-droid/bigpeng-outline-gzh.git \
   ~/.workbuddy/skills/bigpeng-outline-gzh
 ```
 
